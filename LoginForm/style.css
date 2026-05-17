@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+    overflow:hidden;
+}
+
+.container{
+    width:900px;
+    height:550px;
+    display:flex;
+    border-radius:30px;
+    overflow:hidden;
+    box-shadow:0 0 40px rgba(0,0,0,0.5);
+}
+
+/* LEFT SIDE */
+
+.left-panel{
+    width:50%;
+    background:linear-gradient(135deg,#7c3aed,#06b6d4);
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+    position:relative;
+}
+
+.left-panel::before{
+    content:'';
+    position:absolute;
+
+    width:300px;
+    height:300px;
+
+    background:rgba(255,255,255,0.1);
+
+    border-radius:50%;
+
+    top:-100px;
+    left:-100px;
+}
+
+.left-panel::after{
+    content:'';
+    position:absolute;
+
+    width:250px;
+    height:250px;
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:50%;
+
+    bottom:-80px;
+    right:-80px;
+}
+
+.left-panel h1{
+    font-size:45px;
+    margin-bottom:20px;
+    z-index:1;
+}
+
+.left-panel p{
+    font-size:18px;
+    text-align:center;
+    line-height:1.6;
+    z-index:1;
+}
+
+/* RIGHT SIDE */
+
+.right-panel{
+    width:50%;
+    background:white;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding:60px;
+}
+
+.right-panel h2{
+    font-size:35px;
+    margin-bottom:40px;
+    color:#111827;
+}
+
+/* INPUTS */
+
+.input-box{
+    position:relative;
+    margin-bottom:35px;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-bottom:2px solid #cbd5e1;
+
+    outline:none;
+    font-size:16px;
+}
+
+.input-box label{
+    position:absolute;
+    left:0;
+    top:14px;
+
+    color:gray;
+
+    transition:0.3s;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label{
+
+    top:-12px;
+    font-size:13px;
+    color:#7c3aed;
+}
+
+/* BUTTON */
+
+button{
+    width:100%;
+    padding:15px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#7c3aed,#06b6d4);
+
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(124,58,237,0.4);
+}
+
+#message{
+    margin-top:20px;
+    text-align:center;
+    font-weight:bold;
+}

@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:black;
+    position:relative;
+}
+
+/* Animated Neon Background */
+
+body::before{
+    content:'';
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#8a2be2,#000);
+    animation:move1 8s infinite alternate;
+    filter:blur(100px);
+}
+
+body::after{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:radial-gradient(circle,#00ffff,#000);
+    animation:move2 8s infinite alternate;
+    filter:blur(100px);
+}
+
+@keyframes move1{
+    from{
+        transform:translate(-200px,-150px);
+    }
+    to{
+        transform:translate(200px,150px);
+    }
+}
+
+@keyframes move2{
+    from{
+        transform:translate(250px,150px);
+    }
+    to{
+        transform:translate(-250px,-150px);
+    }
+}
+
+.container{
+    width:420px;
+    padding:35px;
+    border-radius:25px;
+    text-align:center;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:
+        0 0 25px #8a2be2,
+        0 0 50px #00ffff;
+    position:relative;
+    z-index:1;
+    animation:pop 1s ease;
+}
+
+@keyframes pop{
+    from{
+        transform:scale(0.5);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+h1,h2{
+    color:white;
+    margin-bottom:20px;
+    text-shadow:0 0 10px #00ffff;
+}
+
+.clock,
+.stopwatch{
+    font-size:45px;
+    font-weight:bold;
+    color:#00ffff;
+    margin-bottom:30px;
+    text-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 40px #8a2be2;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        opacity:0.8;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+button{
+    padding:14px 22px;
+    border:none;
+    border-radius:15px;
+    font-size:16px;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(135deg,#8a2be2,#00ffff);
+    transition:0.3s;
+    font-weight:bold;
+    box-shadow:0 0 15px #00ffff;
+}
+
+button:hover{
+    transform:scale(1.1);
+    box-shadow:
+        0 0 20px #00ffff,
+        0 0 40px #8a2be2;
+}
+
+button:active{
+    transform:scale(0.95);
+}
